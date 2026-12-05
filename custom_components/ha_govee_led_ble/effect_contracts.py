@@ -1181,6 +1181,11 @@ RELEASE_CAPABILITY_CONTRACT: Final = (
     *_declared_capabilities("H617C", _RGBIC_WORKFLOW_DECLARATIONS, confidence=_V.SELECTION_ONLY),
     *_declared_capabilities("H617E", _RGBIC_WORKFLOW_DECLARATIONS),
     *_declared_capabilities(
+        "H70C1",
+        tuple(declaration for declaration in _RGBIC_WORKFLOW_DECLARATIONS if declaration.workflow is not _W.WORKSHOP),
+        confidence=_V.SELECTION_ONLY,
+    ),
+    *_declared_capabilities(
         "H70C2",
         tuple(declaration for declaration in _RGBIC_WORKFLOW_DECLARATIONS if declaration.workflow is not _W.WORKSHOP),
         confidence=_V.SELECTION_ONLY,

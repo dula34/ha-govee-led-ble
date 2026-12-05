@@ -158,6 +158,7 @@ test("canonical backend responses decode through the production validators", () 
     "H612A",
     "H6125",
     "H617A",
+    "H70C1",
     "H70C2",
     "H6022",
     "H617C",

@@ -956,7 +956,8 @@ def test_h70c1_uses_exact_catalogue_with_rgbic_geometry():
     assert profile.support_quality is SupportQuality.EXPERIMENTAL
     assert profile.confirmation_issue == 1
     assert "H70C1" in BLE_DISCOVERABLE_MODELS
-    assert profile.protocol_identity == profile.command_grammar == profile.status_grammar == "H617A"
+    assert profile.protocol_identity == profile.command_grammar == "H617A"
+    assert profile.status_grammar == "H619A"
     assert profile.effect_grammar == "H617A"
     assert profile.scene_catalogue_sku == "H70C1"
     assert profile.scene_command_versions == {0, 1}

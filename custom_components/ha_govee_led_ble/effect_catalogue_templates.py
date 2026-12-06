@@ -394,6 +394,15 @@ H617A_CATALOGUE_TEMPLATES: Final = (
     ),
     *H617A_NATIVE_DIY_TEMPLATES,
 )
+H70C1_CATALOGUE_TEMPLATES: Final = (
+    *_h617a_catalogue_templates(
+        "H70C1",
+        H617A_NATIVE_MUSIC_MODES,
+        painted_addressing="physical_ic",
+        retain_family_palette_limit=True,
+    ),
+    *_rgbic_native_templates(100),
+)
 H70C2_CATALOGUE_TEMPLATES: Final = (
     *_h617a_catalogue_templates(
         "H70C2",

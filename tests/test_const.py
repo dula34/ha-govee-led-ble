@@ -957,13 +957,13 @@ def test_h70c1_uses_exact_catalogue_with_rgbic_geometry():
     assert profile.confirmation_issue == 1
     assert "H70C1" in BLE_DISCOVERABLE_MODELS
     assert profile.protocol_identity == profile.command_grammar == "H617A"
-    assert profile.status_grammar == "H619A"
+    assert profile.status_grammar == "H612A"
     assert profile.effect_grammar == "H617A"
     assert profile.scene_catalogue_sku == "H70C1"
     assert profile.scene_command_versions == {0, 1}
     assert profile.rgbic_scene_v0 is False
     assert profile.physical_ic_count == 100
-    assert profile.segment_count == 10 and profile.segment_group_size == 3
+    assert profile.segment_count == 10 and profile.segment_group_size == 4
     assert profile.supports_rgb and not profile.supports_color_temperature
     assert profile.supports_segment_writes and profile.supports_segment_brightness
     assert not profile.supports_segment_color_temperature
